@@ -935,6 +935,22 @@
           "match": "the \\{@classFeature Protector\\|Cleric\\|XPHB\\|1\\|XPHB\\} option",
           "replace": "the Protector option"
         }
+      ],
+      "book/book-wow.json": [
+        {
+          "match": "\\{@classFeature Magician\\|Druid\\|XPHB\\|1\\|XPHB\\}",
+          "replace": "Magician"
+        },
+        {
+          "match": "\\{@classFeature Warden\\|Druid\\|XPHB\\|1\\|XPHB\\}",
+          "replace": "Warden"
+        }
+      ],
+      "class/class-demonhunter.json": [
+        {
+          "match": "\\{@subclassFeature Soul Cleave\\|Demon Hunter\\|WoW\\|Demon Hunter\\|WoW\\|3\\|WoW}",
+          "replace": "Soul Cleave"
+        }
       ]
     },
     "sourceFiles": [
